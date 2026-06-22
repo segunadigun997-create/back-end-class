@@ -92,7 +92,7 @@ class SingleProductView(generics.GenericAPIView):
             data=request.data,
             partial=True
         )
-        serializer.is_valid(raise_exception==True)
+        serializer.is_valid(raise_exception=True)
         serializer.save()
         return Response(data=serializer.data, status=201)
         
